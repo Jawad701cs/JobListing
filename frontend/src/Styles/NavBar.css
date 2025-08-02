@@ -1,0 +1,103 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e293b; 
+  padding: 15px 20px;
+  color: white;
+  font-family: Arial, sans-serif;
+  gap: 10px; 
+  flex-wrap: wrap; 
+}
+
+ 
+.nav > div:first-child h1 {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 0;
+}
+
+ 
+.nav1 {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+ 
+.nav1 p {
+  margin: 0;
+  cursor: pointer;
+  font-size: 15px;
+  transition: color 0.3s;
+}
+.nav1 p:hover {
+  color: #60a5fa;
+}
+
+.nav1 select {
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  cursor: pointer;
+  font-weight: bold;
+  width: 150px;
+  color:blue
+}
+
+.link {
+  text-decoration: none;
+  font-weight: bold;
+  color: blue;
+
+}
+.link1 {
+  padding: 10px;
+  background-color: white;
+  width: 150px;
+  border-radius: 10px;
+  height: 10px;
+  text-align: center;
+
+}
+
+.nav1 button {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 10px 30px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.nav1 button:hover {
+  background-color: #2563eb;
+}
+
+ 
+@media (max-width: 600px) {
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav1 {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .nav1 button,
+  .nav1 select,
+  .nav1 p {
+    width: 100%;
+  }
+  .link {
+    width: 100%;
+  }
+}

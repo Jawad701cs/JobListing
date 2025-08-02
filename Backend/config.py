@@ -1,0 +1,4 @@
+SQLALCHEMY_DATABASE_URI = (
+    "mysql+pymysql://sql12792893:MawEUV2hSJ@sql12.freesqldatabase.com:3306/sql12792893"
+)
+SQLALCHEMY_TRACK_MODIFICATIONS = False
